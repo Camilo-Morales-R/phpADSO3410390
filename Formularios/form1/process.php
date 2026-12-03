@@ -1,15 +1,15 @@
 <?php
 # Operador ternario
-    $nombre = isset($_POST ["txtnombre"]) ? $_POST ["txtnombre"] : "" ;
-    if (isset($_POST ["txtnombre"])) {
-        $nombre = $_POST ["txtnombre"];
-        }else{
-            $nombre = "";
-        }
-        $email = isset($_POST ["txtEmail"]) ? $_POST ["txtEmail"] : "" ;
+$nombre = isset($_POST["txtnombre"]) ? $_POST["txtnombre"] : "";
+if (isset($_POST["txtnombre"])) {
+    $nombre = $_POST["txtnombre"];
+}else{
+    $nombre = "";
+}
+$email = isset($_POST["txtEmail"]) ? $_POST["txtEmail"] : "";
 
-        #Operador nulo seguro
-        $telefono = $_POST ["txtTelefono"] ?? 0;
+#Operador nulo seguro
+$telefono = $_POST["txtTelefono"] ?? 0;
 ?>
 <!DOCTYPE html>
 <html lang="en">

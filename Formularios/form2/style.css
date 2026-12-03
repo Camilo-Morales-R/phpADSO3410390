@@ -9,16 +9,15 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: rgb(240, 237, 233);
+    background-color: rgb(46, 196, 237);
     padding: 20px;
 }
 
 .container{
-    background-color: aliceblue;
+    background-color: rgb(175, 226, 240);
     padding: 0.5rem;
     border-radius: 10px;
     box-shadow: 0 10px 25px rgb(0, 0, 0, 0.2);
-
 }
 
 form{
@@ -30,7 +29,7 @@ form{
 }
 form h2{
     font-size: 1.5rem;
-    color: rgb(38, 125, 201);
+    color: rgb(7, 74, 133);
     text-align: center;
 }
 .campo{
@@ -50,7 +49,7 @@ label{
 button{
     padding: 10px;
     border-radius: 8px;
-    background-color: rgb(164, 205, 241);
+    background-color: rgb(17, 124, 218);
     border: none;
     cursor: pointer;
     font-weight: 600;
@@ -59,13 +58,13 @@ button{
     transition: background-color 0.2s;
 }
 button:hover{
-    background-color: rgb(40, 102, 156 );
+    background-color: rgb(49, 102, 150);
 }
 
 .custom-select{
-    width: 80%;
+    width: 100%;
     padding: 0.6rem;
-    background-color: rgb(255, 255, 255);
+    background-color: #fff;
     border-radius: 5px;
-    border: 1px solid #7a5d5d;
+    border: 1px solid #cccccc;
 }

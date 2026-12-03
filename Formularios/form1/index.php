@@ -12,17 +12,17 @@
             <h2>Registro de usuario</h2>
             <div class="campo">
                 <label for="txtnombre">Nombre</label>
-                <input type="text" name ="txtNombre" id="txtNombre">
+                <input type="text" name="txtNombre" id="txtNombre">
             </div>
             <div class="campo">
                 <label for="txtemail">Email</label>
-                <input type="email" name ="txtEmail" id="txtEmail">
+                <input type="email" name="txtEmail" id="txtEmail">
             </div>
             <div class="campo">
                 <label for="txttelefono">Telefono</label>
-                <input type="tel" name ="txtTelefono" id="txtTelefono">
+                <input type="tel" name="txtTelefono" id="txtTelefono">
             </div>
-            <button type ="submit">Enviar</button>
+            <button type="submit">Enviar</button>
         </form>
     </main>
 </body>

@@ -1,17 +1,16 @@
 <?php
-   // $_post[] es un array asociativo que tra los datos enviados por POST del formulario
-$nombre = isset($_POST["txtNombre"]) ? $_POST ["txtNombre"]: "";
-$ciudad = isset($_POST["txtCiudad"]) ? $_POST ["txtCiudad"]: "";
-$email = isset($_POST["txtEmail"]) ? $_POST ["txtEmail"]: "";
+// $_post[] es un array asociativo que trae los enviados por post del formulario
+$nombre = isset($_POST["txtNombre"]) ? $_POST["txtNombre"] : "";
+$email = isset($_POST["txtEmail"]) ? $_POST["txtEmail"] : "";
 $telefono = $_POST["txtTelefono"] ?? 0;
+$ciudad = $_POST["txtCiudad"] ?? "";
 $edad = $_POST["txtEdad"] ?? -1;
-
-if($edad >= 18){
-   $msg = "Usted es mayor de edad";
-}elseif($edad >= 0){
-   $msg = "Usted es Menor de edad";
-}else{
-   $msg = "Usted es Menor de edad";
+if ($edad >= 18){
+    $msg = "Usted es mayor de edad";
+}elseif ($edad >= 0) {
+    $msg = "Usted es menor de edad";
+} else {
+    $msg = "Edad Incorrecta";
 }
 ?>
 <!DOCTYPE html>
@@ -40,7 +39,7 @@ if($edad >= 18){
             <label for="Edad">Edad: <?php echo $edad ?></label>
         </div>
         <div class="campo">
-            <label>Mayoria de edad: <?php echo $msg;?></label>
+            <label>Mayoria edad: <?php echo $msg;?></label>
         </div>
     </main>
 </body>

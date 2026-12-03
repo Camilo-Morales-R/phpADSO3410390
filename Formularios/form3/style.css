@@ -9,7 +9,7 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: rgb(240, 237, 233);
+    background-color: rgb(17, 176, 255);
     padding: 20px;
 }
 
@@ -18,13 +18,12 @@ body{
     padding: 0.5rem;
     border-radius: 10px;
     box-shadow: 0 10px 25px rgb(0, 0, 0, 0.2);
-
 }
 
 form{
     display: flex;
     flex-direction: column;
-    gap: 15px;
+    gap: 1rem;
     justify-content: center;
     align-items: center;
 }
@@ -35,7 +34,7 @@ form h2{
 }
 .campo{
     display: flex;
-    justify-content: space-between;
+    /*justify-content: space-between;*/
     align-items: center;
     gap: 6px;
 }
@@ -59,13 +58,33 @@ button{
     transition: background-color 0.2s;
 }
 button:hover{
-    background-color: rgb(40, 102, 156 );
+    background-color: rgb(49, 102, 150);
 }
 
 .custom-select{
-    width: 80%;
-    padding: 0.6rem;
-    background-color: rgb(255, 255, 255);
+    width: 100%;
+    padding: 0.4rem;
+    background-color: #fff;
     border-radius: 5px;
-    border: 1px solid #7a5d5d;
+    border: 1px solid #8b8989;
+}
+.custom-radio{
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+.radio-group, .check-group{
+    display: flex;
+    gap: .5rem;
+}
+.radio-container, .check-container{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+}
+.check-group input{
+    width: 20px;
+}
+textarea{
+    width: 100%;
 }
