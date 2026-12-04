@@ -47,8 +47,6 @@ HTML;
  $randomtexto = ["diez","once", "Doce", "trece", "catorce", "quince"];
     $texto = $randomtexto[$numero -10];
     echo "<div> $numero y se escribe $texto";
-
-  
     ?>
 </body>
 </html>
